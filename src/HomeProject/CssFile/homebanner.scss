@@ -1,0 +1,48 @@
+#homeSec{
+    position: relative;
+    padding: 100px 0;
+    .sideImg{
+        .firstImg{
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            width: 11%;
+        }
+        .secondImg{
+            position: absolute;
+            top: -119px;
+            right: 0;
+            bottom: 0;
+            width:41%;
+        }
+    }
+    .bannerInfo{
+        position: relative;
+        z-index: 2;
+        margin-left: 56px;
+        h5{
+            font-size: 15px;
+            font-weight: 500;
+            text-transform: uppercase;
+            color: var(--bgColor);
+            font-family: var(--lora);
+            letter-spacing: 2px;
+            padding-bottom: 10px;
+        }
+        h1{
+            font-size: 42px;
+            font-weight: 500;
+            font-family: var(--lora);
+            color: var(--balck);
+            padding-bottom: 5px;
+        }
+        p{
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 26px;
+            padding-bottom: 20px;
+        }
+    }
+}

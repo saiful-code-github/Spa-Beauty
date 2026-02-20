@@ -1,0 +1,62 @@
+#aboutSec {
+    position: relative;
+
+    .img_box {
+        position: relative;
+
+        img {
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .img1 {
+            top: -40px;
+            left: 11%;
+            width: 12%;
+            z-index: 2;
+        }
+
+        .img2 {
+            top: 164px;
+            width: 6%;
+            z-index: 2;
+            left: 87%;
+        }
+    }
+    .text_info{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        margin-top: 100px;
+        img{
+            width: 9%;
+        }
+        h5{
+            font-size: 16px;
+            font-weight: 500;
+            color: rgb(163, 163, 163);
+            text-transform: uppercase;
+            font-family: var(--lato);
+            padding:10px 0 10px 0;
+        }
+        h2{
+            font-size: 32px;
+            font-weight: 600;
+            text-transform: capitalize;
+            padding-bottom: 10px;
+            font-family: var(--lora);
+        }
+        p{
+            font-size: 15px;
+            font-weight: 400;
+            line-height: 24px;
+            font-family: var(--lato);
+            color: rgb(163, 163, 163);
+            width: 55%;
+            display: block;
+            text-align: center;
+        }
+    }
+}

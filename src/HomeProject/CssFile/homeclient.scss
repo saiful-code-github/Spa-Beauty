@@ -1,0 +1,45 @@
+#homeClientSec{
+    padding: 40px 0 30px 0;
+    margin-top: 40px;
+    background-color:var(--bgBackground) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    .main_box{
+        i{
+            font-size:58px;
+            color:var(--bgColor);
+        }
+        p{
+            font-size: 15px;
+            font-weight: 400;
+            color:rgb(58, 57, 57);
+            font-family: var(--lato);
+            width:52%;
+            display: block;
+            text-align: center;
+            margin: 0 auto;
+            padding-bottom: 20px;
+        }
+        img{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto;
+        }
+        h4{
+            font-size: 18px;
+            font-weight: 500;
+            color: var(--balck);
+            font-family: var(--lora);
+            margin-top: 15px;
+            span{
+                color: rgb(94, 93, 93);
+                font-size: 14px;
+                font-family: var(--lato);
+            }
+        }
+    }   
+}
